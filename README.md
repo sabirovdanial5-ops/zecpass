@@ -3,10 +3,8 @@
 **Category:** 2 · Identity & Communication (access) · Zcash Build Weekend Astana 2026
 
 ## Team
-- Danial — team lead, product, bot development (with AI assistance)
-- Tamer — Zcash integration: zcash-devtool, testnet wallets, viewing-key watcher
-- Ali — GitHub repository, README, submission
-- Mia — testing (owner/member flows), English texts, demo video
+- Danial — team lead, product, bot development (with AI assistance), Zcash wallets and testnet payments
+- Arlan — testing (owner and member flows), demo video
 
 ## Problem
 Paid Telegram channels and private chats are everywhere: trading signals, courses, communities, creators.
