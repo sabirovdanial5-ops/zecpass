@@ -1,0 +1,16 @@
+.env
+.venv/
+__pycache__/
+*.sqlite
+watch-wallet/
+shop-wallet/
+buyer-wallet/
+*identity*.txt
+zcash-devtool/
+*.age
+key.txt
+club-wallet/
+buyer-wallet
+zcash-devtool
+club-wallet
+watch-wallet
